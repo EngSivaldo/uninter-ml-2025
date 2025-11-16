@@ -1,0 +1,93 @@
+# =========================================
+#   PYTHON
+# =========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuição / pacotes
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtualenv / Conda / Venv
+.venv/
+venv/
+env/
+ENV/
+*.conda
+*.yaml
+.conda/
+conda-meta/
+bin/
+Lib/
+Scripts/
+include/
+
+# Logs
+*.log
+
+# ================================
+#   JUPYTER NOTEBOOK
+# ================================
+
+.ipynb_checkpoints/
+.jupyter/
+*.nbconvert/
+profile_default/
+__pycache__/
+
+# Arquivos temporários criados ao rodar notebooks
+*.checkpoint.ipynb
+*.nbconvert.ipynb
+
+# ================================
+#   VS CODE / IDEs
+# ================================
+
+.vscode/
+.idea/
+*.code-workspace
+
+# ================================
+#   SISTEMA
+# ================================
+
+.DS_Store
+Thumbs.db
+
+# ================================
+#   ARQUIVOS DE DADOS (GRANDES)
+#   Caso queira versionar apenas tratados
+# ================================
+
+datasets/brutos/*
+datasets/externos/*
+datasets/tratados/*
+
+# (EXCETOS)
+!datasets/.gitkeep
+!datasets/brutos/.gitkeep
+!datasets/externos/.gitkeep
+!datasets/tratados/.gitkeep
+
+# ================================
+#   BACKUPS
+# ================================
+
+*.bak
+*.tmp
+*.swp
+*.swo
